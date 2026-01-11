@@ -1,0 +1,32 @@
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {section}{ВВЕДЕНИЕ}{8}{section*.5}%
+\contentsline {section}{\numberline {1}Анализ предметной области}{11}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Введение и актуальность}{11}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Принцип работы алгоритма LZW}{11}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Применение LZW в формате GIF}{12}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}Области применения и реализации}{12}{subsection.1.4}%
+\contentsline {subsection}{\numberline {1.5}Сравнение с другими методами сжатия}{13}{subsection.1.5}%
+\contentsline {section}{\numberline {2}Техническое задание}{15}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Основание для разработки}{15}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Цель и назначение разработки}{15}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Требования пользователя к функциям библиотеки}{15}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Моделирование вариантов использования}{16}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Требования к оформлению документации}{16}{subsection.2.5}%
+\contentsline {section}{\numberline {3}Технический проект}{17}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Общая характеристика организации решения задачи}{17}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Архитектура библиотеки}{17}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Описание формата GIF}{18}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Описание алгоритма декодирования LZW}{18}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}Функции библиотеки и их взаимодействие}{19}{subsection.3.5}%
+\contentsline {section}{\numberline {4}Рабочий проект}{20}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Функции, используемые при разработке библиотеки}{20}{subsection.4.1}%
+\contentsline {subsubsection}{\numberline {4.1.1}Детальное описание ключевых функций}{21}{subsubsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.2}Модульное тестирование функций библиотеки}{23}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Системное тестирование разработанной библиотеки}{23}{subsection.4.3}%
+\contentsline {section}{ЗАКЛЮЧЕНИЕ}{25}{section*.7}%
+\contentsline {section}{СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ}{26}{Item.18}%
+\contentsline {section}{ПРИЛОЖЕНИЕ А\ Фрагменты исходного кода программы}{28}{section*.9}%
